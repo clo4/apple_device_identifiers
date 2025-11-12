@@ -1,5 +1,5 @@
 /**
- * This file was generated automatically on 2023-10-01.
+ * This file was generated automatically on 2025-11-12.
  *
  * @module
  */
@@ -232,6 +232,15 @@ export const devices = {
   "iPhone 15 Plus": "iPhone15,5",
   "iPhone 15 Pro": "iPhone16,1",
   "iPhone 15 Pro Max": "iPhone16,2",
+  "iPhone 16": "iPhone17,3",
+  "iPhone 16 Plus": "iPhone17,4",
+  "iPhone 16 Pro": "iPhone17,1",
+  "iPhone 16 Pro Max": "iPhone17,2",
+  "iPhone 16e": "iPhone17,5",
+  "iPhone 17": "iPhone18,3",
+  "iPhone 17 Pro": "iPhone18,1",
+  "iPhone 17 Pro Max": "iPhone18,2",
+  "iPhone Air": "iPhone18,4",
   "iPod touch (1st generation)": "iPod1,1",
   "iPod touch (2nd generation)": "iPod2,1",
   "iPod touch (3rd generation)": "iPod3,1",
@@ -576,6 +585,15 @@ export const identifiers = {
   "iPhone15,5": ["iPhone 15 Plus"],
   "iPhone16,1": ["iPhone 15 Pro"],
   "iPhone16,2": ["iPhone 15 Pro Max"],
+  "iPhone17,3": ["iPhone 16"],
+  "iPhone17,4": ["iPhone 16 Plus"],
+  "iPhone17,1": ["iPhone 16 Pro"],
+  "iPhone17,2": ["iPhone 16 Pro Max"],
+  "iPhone17,5": ["iPhone 16e"],
+  "iPhone18,3": ["iPhone 17"],
+  "iPhone18,1": ["iPhone 17 Pro"],
+  "iPhone18,2": ["iPhone 17 Pro Max"],
+  "iPhone18,4": ["iPhone Air"],
   "iPod1,1": ["iPod touch (1st generation)"],
   "iPod2,1": ["iPod touch (2nd generation)"],
   "iPod3,1": ["iPod touch (3rd generation)"],
